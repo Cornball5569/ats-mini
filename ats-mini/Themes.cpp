@@ -531,6 +531,54 @@ ColorTheme theme[] =
     0xE73C, // scan_snr
     0xE73C, // scan_rssi
   },
+
+{
+    "Selene",
+    0x18C3, // bg
+    0xDEFB, // text
+    0xB5D6, // text_muted
+    0xEA49, // text_warn
+    0xB5D6, // smeter_icon
+    0x7586, // smeter_bar
+    0xEA49, // smeter_bar_plus
+    0x18C3, // smeter_bar_empty
+    0xEA49, // save_icon
+    0xB5D6, // stereo_icon
+    0xEA49, // rf_icon
+    0x7586, // rf_icon_conn
+    0xDEFB, // batt_voltage
+    0xDEFB, // batt_border
+    0x7586, // batt_full
+    0xEA49, // batt_low
+    0x18C3, // batt_charge
+    0xDD85, // batt_icon
+    0xB5D6, // band_text
+    0xB5D6, // mode_text
+    0xB5D6, // mode_border
+    0x18C3, // box_bg
+    0xB5D6, // box_border
+    0xB5D6, // box_text
+    0xEA49, // box_off_bg
+    0xB5D6, // box_off_text
+    0x18C3, // menu_bg
+    0xEA49, // menu_border
+    0xDEFB, // menu_hdr
+    0xB5D6, // menu_item
+    0x39E7, // menu_hl_bg
+    0xDEFB, // menu_hl_text
+    0xB5D6, // menu_param
+    0xDEFB, // freq_text
+    0xB5D6, // funit_text
+    0xEA49, // freq_hl
+    0xDD85, // freq_hl_sel
+    0xB5D6, // rds_text
+    0xDEFB, // scale_text
+    0EA49x, // scale_pointer
+    0xB5D6, // scale_line
+    0x73AE, // scan_grid
+    0x4636, // scan_snr
+    0x7586, // scan_rssi
+  },
 };
 
 uint8_t themeIdx = 0;

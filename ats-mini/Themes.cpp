@@ -573,7 +573,7 @@ ColorTheme theme[] =
     0xDD85, // freq_hl_sel
     0xB5D6, // rds_text
     0xDEFB, // scale_text
-    0EA49x, // scale_pointer
+    0xEA49, // scale_pointer
     0xB5D6, // scale_line
     0x73AE, // scan_grid
     0x4636, // scan_snr
